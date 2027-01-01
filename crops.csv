@@ -1,0 +1,57 @@
+id,name,weeks_from_last_frost,fixed_month,fixed_day,frost,starts_as,weeks_indoors,picking_window_days,family,plate,height_in,support,sun_note,perennial,flower,yield_per_plant,retired
+3f1590e5-33c0-8109-a631-d0465786ca47,Oregano,0,,,Hardy,Bought plant,,78,Mint family,L,18,{},"any bed; perennial, stays put",true,false,,false
+3f1590e5-33c0-810a-b9f6-e6eb1d775bfb,Basil,1,,,Tender,Seed started indoors,6,90,Mint family,M,24,{},any bed,false,false,,false
+3f1590e5-33c0-810b-9c15-f0514046a9b6,Acorn squash,1,,,Tender,Seed sown outdoors,,30,Squash family,XL,24,{},needs full sun,false,false,3–8 squash (Sow True),false
+3f1590e5-33c0-8112-a481-c7932872ddaf,Shallot,,10,15,Hardy,Cloves or sets,,21,Onion family,S,15,{},needs full sun,false,false,4 shallots,false
+3f1590e5-33c0-811c-bcf3-ccd8e43c6d60,Butternut squash,1,,,Tender,Seed sown outdoors,,30,Squash family,XL,24,{},needs full sun,false,false,About 10 lb of squash (Cornell),false
+3f1590e5-33c0-8121-8fac-c8e0e8526b49,Upland cress,11,,,Hardy,Seed sown outdoors,,60,Brassicas,S,8,{},part shade OK (NE bed),false,false,,false
+3f1590e5-33c0-8122-8fe3-ea202b120afe,Potato,-3,,,Half-hardy,Cloves or sets,,21,Nightshades,XL,24,{},needs full sun,false,false,6–12 potatoes (Sow True); 2–3 lb (Cornell),false
+3f1590e5-33c0-8129-983d-ca5b98dc2662,Heirloom tomato,1,,,Tender,Seed started indoors,6,55,Nightshades,L,84,{Trellis},"SE trellis, down the middle, single stem; needs full sun",false,false,10–20 lb of tomatoes (Cornell),false
+3f1590e5-33c0-8132-958a-ffebb22869c4,Beet,-5,,,Half-hardy,Seed sown outdoors,,21,Beet family,XS,14,{},part shade OK; roots stay smaller,false,false,"1 beet, about 5 oz (Cornell)",false
+3f1590e5-33c0-8135-b3b1-daeae1d0cb90,Garlic,,10,15,Hardy,Cloves or sets,,21,Onion family,M,18,{},needs full sun,false,false,1 head,false
+3f1590e5-33c0-8136-b6f4-ce33cf5596b4,Zinnia,1,,,Tender,Seed sown outdoors,,,Daisy family,M,24,{},needs full sun; bed ends and edges,false,true,,false
+3f1590e5-33c0-813d-a1e4-d0be9ae92d06,Parsnip,-3,,,Hardy,Seed sown outdoors,,60,Carrot family,XS,18,{},part shade OK,false,false,"1 parsnip, 5–8 oz (Cornell)",false
+3f1590e5-33c0-814a-956d-c4ec5645cfe7,Leek,-4,,,Hardy,Bought plant,,85,Onion family,S,24,{},needs full sun,false,false,1 leek,false
+3f1590e5-33c0-814c-ba08-d9890aa0dac2,Bok choy,-4,,,Half-hardy,Seed started indoors,4,21,Brassicas,L,14,{},part shade OK (north side of a trellis),false,false,1 head,false
+3f1590e5-33c0-8152-a4bc-cb98abd8340e,Cucumber,1,,,Tender,Seed sown outdoors,,45,Squash family,L,72,{Trellis},tall: north bed; needs full sun,false,false,About 4 cucumbers (Cornell),false
+3f1590e5-33c0-8153-b453-c177ee26fed6,Florence fennel,11,,,Hardy,Seed started indoors,4,21,Carrot family,M,24,{},needs full sun,false,false,1 bulb,false
+3f1590e5-33c0-8158-a1ca-dc02797bbee4,Sugar snap pea,-6,,,Hardy,Seed sown outdoors,,25,Legumes,XS,72,{Trellis},"SE trellis, down the middle, spring only; needs full sun",false,false,About 3 oz of pods (Cornell),false
+3f1590e5-33c0-815a-8407-ee5d4495171c,Cabbage,-4,,,Hardy,Seed started indoors,6,21,Brassicas,L,15,{},full sun,false,false,"1 head, about 2 lb (Cornell)",false
+3f1590e5-33c0-815a-b2d6-c4eb499cb4dc,Arugula,-5,,,Half-hardy,Seed sown outdoors,,25,Brassicas,S,10,{},part shade OK (north side of a trellis),false,false,Unknown,false
+3f1590e5-33c0-8163-ab01-e27dfe1917a4,Broccoli,-3,,,Hardy,Seed started indoors,6,21,Brassicas,XL,24,{},part shade OK (north side of a trellis),false,false,"1 head plus side shoots, about 19 oz (Cornell)",false
+3f1590e5-33c0-8173-9c85-fcacc9d1fd56,Carrot,-5,,,Half-hardy,Seed sown outdoors,,30,Carrot family,XS,12,{},part shade OK; roots stay smaller,false,false,"1 carrot, about 2 oz (Cornell)",false
+3f1590e5-33c0-8176-83d7-d495184bd053,Green onion,-6,,,Hardy,Seed sown outdoors,,40,Onion family,S,12,{},part shade OK,false,false,Unknown,false
+3f1590e5-33c0-8177-a8e1-ffe21a8a99ad,Sweet pepper,3,,,Tender,Seed started indoors,8,55,Nightshades,L,24,{},needs full sun,false,false,About 4 lb of peppers (Cornell),false
+3f1590e5-33c0-8179-a57c-dba76a2f5a9f,Sage,0,,,Hardy,Bought plant,,78,Mint family,L,24,{},"any bed; perennial, stays put",true,false,,false
+3f1590e5-33c0-817c-a4ea-d42b17354b90,Cherry tomato,1,,,Tender,Seed started indoors,6,75,Nightshades,L,84,{Cage},"Vego FlexGrow 16.5"" cage (69"" tall), apart from the heirlooms, not in a trellis bed; keep 2–3 stems and top it at the cage top; needs full sun",false,false,10–20 lb of tomatoes (Cornell),false
+3f1590e5-33c0-8182-8d8f-f525e5f9f033,Leaf lettuce,-4,,,Half-hardy,Seed sown outdoors,,30,Daisy family,XS,6,{},part shade OK (north side of a trellis),false,false,1 plant (Cornell),false
+3f1590e5-33c0-818d-9020-db397ad502f6,Hot pepper,3,,,Tender,Seed started indoors,8,60,Nightshades,L,24,{},needs full sun,false,false,About 4 lb of peppers (Cornell),false
+3f1590e5-33c0-8199-8fe9-d9c7e47f8ae8,Rosemary,1,,,Tender,Bought plant,,180,Mint family,L,48,{},"In a pot; bring indoors before frost; perennial, stays put",true,false,,false
+3f1590e5-33c0-819c-9a48-f649231cd5c3,Radish,-6,,,Hardy,Seed sown outdoors,,14,Brassicas,XS,8,{},part shade OK,false,false,1 radish,false
+3f1590e5-33c0-81a4-bba7-f22fab3d17c9,Turnip,-5,,,Hardy,Seed sown outdoors,,21,Brassicas,XS,14,{},part shade OK,false,false,"1 turnip, 6–8 oz (Cornell)",false
+3f1590e5-33c0-81a7-9f45-da932e18956f,Mint,-2,,,Hardy,Bought plant,,102,Mint family,M,24,{},"In a pot; perennial, stays put",true,false,,false
+3f1590e5-33c0-81ad-bd96-fc9bbf9b28f0,Tomatillo,2,,,Tender,Seed started indoors,5,45,Nightshades,XL,42,{Cage},tall: north bed; needs full sun,false,false,Unknown,false
+3f1590e5-33c0-81af-ac0e-db29ec264c4d,Kale,-3,,,Hardy,Seed started indoors,5,90,Brassicas,L,15,{},any bed,false,false,,false
+3f1590e5-33c0-81b2-803f-cec406edbd1f,Cilantro,-4,,,Half-hardy,Seed sown outdoors,,21,Carrot family,S,18,{},any bed,false,false,,false
+3f1590e5-33c0-81b2-957d-f305691f565d,Bush bean,1,,,Tender,Seed sown outdoors,,25,Legumes,S,24,{},needs full sun,false,false,About 4 oz of beans (Cornell),false
+3f1590e5-33c0-81b2-b509-fdc2dd4d753c,Eggplant,3,,,Tender,Seed started indoors,8,50,Nightshades,L,24,{Cage},tall: north bed; needs full sun,false,false,2–3 eggplants (Cornell),false
+3f1590e5-33c0-81bb-8ef7-f22461a1f622,Thyme,0,,,Hardy,Bought plant,,78,Mint family,M,9,{},"any bed; perennial, stays put",true,false,,false
+3f1590e5-33c0-81c1-9e57-c13945459b4c,Marigold,1,,,Tender,Seed sown outdoors,,,Daisy family,M,12,{},needs full sun; bed ends and edges,false,true,,false
+3f1590e5-33c0-81c1-abf8-d14235ef9fc2,Chives,-4,,,Hardy,Seed started indoors,8,116,Onion family,S,15,{},"any bed; perennial, stays put",true,false,,false
+3f1590e5-33c0-81c2-92dc-e9a5a7eb6c31,Spinach,-6,,,Hardy,Seed sown outdoors,,25,Beet family,S,10,{},part shade OK (north side of a trellis),false,false,About 2 oz (Cornell),false
+3f1590e5-33c0-81c2-a9b8-fb0716027add,Head lettuce,-4,,,Half-hardy,Seed started indoors,5,21,Daisy family,M,8,{},part shade OK (north side of a trellis),false,false,1 head,false
+3f1590e5-33c0-81c6-a078-d48749849c59,Dill,-3,,,Half-hardy,Seed sown outdoors,,40,Carrot family,M,18,{},any bed,false,false,,false
+3f1590e5-33c0-81c8-8c83-d0c61ab85e65,Pie pumpkin,1,,,Tender,Seed sown outdoors,,30,Squash family,XL,24,{},needs full sun,false,false,1–2 pumpkins (Cornell),false
+3f1590e5-33c0-81cc-8f44-cbc99d06051f,Delicata squash,1,,,Tender,Seed sown outdoors,,30,Squash family,XL,24,{},needs full sun,false,false,Up to 8 squash (Southern Exposure),false
+3f1590e5-33c0-81d3-ae45-c72234d260cf,Collards,-3,,,Hardy,Seed started indoors,5,90,Brassicas,L,30,{},any bed,false,false,Unknown,false
+3f1590e5-33c0-81d7-8ca8-ee80dbe4d1c1,Parsley,-4,,,Hardy,Seed started indoors,8,150,Carrot family,M,12,{},any bed,false,false,,false
+3f1590e5-33c0-81da-b481-ff130999cf0c,Shelling pea,-6,,,Hardy,Seed sown outdoors,,14,Legumes,XS,36,{Trellis},"SE trellis, down the middle, spring only; needs full sun",false,false,About 3 oz of pods (Cornell),false
+3f1590e5-33c0-81dc-bca1-d060dccb1e81,Summer squash,1,,,Tender,Seed sown outdoors,,60,Squash family,XL,36,{},"needs full sun; staked: push a 5–6 ft stake in on sowing day, tie the stem loosely every 6–8 in, snap off low yellow leaves",false,false,4–5 squash (Cornell),false
+3f1590e5-33c0-81e6-b2f7-f83820727989,Pole bean,1,,,Tender,Seed sown outdoors,,50,Legumes,S,72,{Trellis},tall: north bed; needs full sun,false,false,About 11 oz of beans (Cornell),false
+3f1590e5-33c0-81f1-8101-d3c31fc1bf8d,Onion,-6,,,Hardy,Cloves or sets,,21,Onion family,S,18,{},needs full sun,false,false,1 onion,false
+3f1590e5-33c0-81fa-b7f8-e356ca66d29e,Zucchini,1,,,Tender,Seed sown outdoors,,60,Squash family,XL,36,{},"needs full sun; staked: push a 5–6 ft stake in on sowing day, tie the stem loosely every 6–8 in, snap off low yellow leaves",false,false,4–5 squash (Cornell),false
+3f3590e5-33c0-8125-8516-e5f803d48a82,Sweet alyssum,0,,,Half-hardy,Seed started indoors,6,90,Brassicas,XS,6,{},any bed; bed ends and edges,false,true,,false
+3f3590e5-33c0-8127-9e0b-f078054ffcd3,Nasturtium,1,,,Tender,Seed sown outdoors,,70,Nasturtium family,M,12,{},any bed; bed ends and edges,false,true,,false
+3f3590e5-33c0-8194-9a2a-f151daefa18a,Calendula,-2,,,Hardy,Seed sown outdoors,,120,Daisy family,M,18,{},any bed; bed ends and edges,false,true,,false
+40b590e5-33c0-815e-a86b-c02ebd0ad367,Mustard greens,-6,,,Hardy,Seed sown outdoors,,21,Brassicas,M,18,{},part shade OK (NE bed); bolts in summer heat,false,false,,false
+40b590e5-33c0-817a-a4e6-e05c14a1c07f,Curly cress,-6,,,Hardy,Seed sown outdoors,,14,Brassicas,XS,8,{},part shade OK (NE bed),false,false,,false
